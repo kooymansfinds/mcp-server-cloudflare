@@ -1,5 +1,27 @@
 # cloudflare-casb-mcp-server
 
+## 0.1.12
+
+### Patch Changes
+
+- Updated dependencies [f77355c]
+  - @repo/mcp-common@0.20.5
+
+## 0.1.11
+
+### Patch Changes
+
+- 50926ec: Bump @cloudflare/workers-oauth-provider to ^0.4.0, add resourceMatchOriginOnly migration flag and 30-day refresh token TTL
+- Updated dependencies [50926ec]
+  - @repo/mcp-common@0.20.4
+
+## 0.1.10
+
+### Patch Changes
+
+- Updated dependencies [01a172e]
+  - @repo/mcp-common@0.20.3
+
 ## 0.1.9
 
 ### Patch Changes

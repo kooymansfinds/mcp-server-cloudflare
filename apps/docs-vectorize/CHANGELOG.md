@@ -1,5 +1,27 @@
 # docs-vectorize
 
+## 0.5.4
+
+### Patch Changes
+
+- Updated dependencies [f77355c]
+  - @repo/mcp-common@0.20.5
+
+## 0.5.3
+
+### Patch Changes
+
+- 50926ec: Bump @cloudflare/workers-oauth-provider to ^0.4.0, add resourceMatchOriginOnly migration flag and 30-day refresh token TTL
+- Updated dependencies [50926ec]
+  - @repo/mcp-common@0.20.4
+
+## 0.5.2
+
+### Patch Changes
+
+- Updated dependencies [01a172e]
+  - @repo/mcp-common@0.20.3
+
 ## 0.5.1
 
 ### Patch Changes

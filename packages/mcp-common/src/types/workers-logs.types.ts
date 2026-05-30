@@ -259,6 +259,7 @@ export const zCloudflareMiniEvent = z.object({
 		'tail',
 		'rpc',
 		'websocket',
+		'workflow',
 		'unknown',
 	]),
 	entrypoint: z.string().optional(),
@@ -287,8 +288,8 @@ export const zCloudflareEvent = zCloudflareMiniEvent.extend({
 		)
 		.optional(),
 	dispatchNamespace: z.string().optional(),
-	wallTimeMs: z.number(),
-	cpuTimeMs: z.number(),
+	wallTimeMs: z.number().optional(),
+	cpuTimeMs: z.number().optional(),
 })
 
 const zSourceSchema = z.object({
@@ -392,7 +393,7 @@ export const zQueryRunRequest = z.object({
 			.number()
 			.int()
 			.nonnegative()
-			.max(100)
+			.max(2000)
 			.optional()
 			.describe(
 				'Use this limit when view is calculation and a group by is present. 10 is a sensible default'
@@ -408,7 +409,7 @@ export const zQueryRunRequest = z.object({
 		),
 	limit: z
 		.number()
-		.max(100)
+		.max(2000)
 		.optional()
 		.default(5)
 		.describe(
